@@ -3,9 +3,11 @@ on:
   push:
     branches:
       - master
+      - runtime
   pull_request:
     branches:
       - master
+      - runtime
 
 permissions:
   contents: read
